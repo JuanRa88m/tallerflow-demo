@@ -38,10 +38,8 @@ npm run dev
 
 En otra terminal, comprueba el estado del servidor y abre el simulador:
 
-```bash
 curl http://localhost:3000/salud
 npm run chat -- --de +34612345678
-```
 
 El chat simula la llamada perdida y te deja responder con texto libre o elegir opciones. Para revisar y confirmar una cita solicitada, abre [el panel local](http://localhost:3000/admin) e inicia sesión con `ADMIN_USER` y `ADMIN_PASSWORD` de tu `.env`.
 
