@@ -45,9 +45,6 @@ npm run chat -- --de +34612345678
 
 El chat simula la llamada perdida y te deja responder con texto libre o elegir opciones. Para revisar y confirmar una cita solicitada, abre [el panel local](http://localhost:3000/admin) e inicia sesión con `ADMIN_USER` y `ADMIN_PASSWORD` de tu `.env`.
 
-## Documentación y próximos pasos
 
-- [Diagrama de la conversación](docs/estados.md)
-- [Plantillas de WhatsApp](docs/plantillas.md)
 
 Pendiente: validar las firmas de los webhooks, habilitar el envío real, añadir Docker y documentar el alta de nuevos negocios.
